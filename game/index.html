@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOID WINGMAN — best arcade game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a0d26; }
+  body { display: flex; flex-direction: column; align-items: center; font-family: sans-serif; }
+  canvas { display: block; width: 1280px; height: 720px; max-width: 100vw; }
+  #help { color: #9fb0d8; font-size: 14px; padding: 10px 16px; text-align: center; line-height: 1.6; }
+  #help b { color: #ffd76a; }
+  #save { display: none; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="help">
+  <b>VOID WINGMAN</b> — slingshot around the planets, chain the multiplier, and fly with a wingman.<br>
+  Arrows steer &nbsp;·&nbsp; <b>[B]</b> BURST 10 shards — shatter nearby rocks &nbsp;·&nbsp; <b>[O]</b> ORBIT LOCK 5 shards — hold a stable orbit<br>
+  <b>[D]</b> DEPLOY 15 shards — launch the drone, it collects shards on its own &nbsp;·&nbsp; <b>[S]</b> RECALL — bank its carry ×2<br>
+  <b>[R]</b> restart instantly &nbsp;·&nbsp; <b>[P]</b> preview the pick screen
+</div>
+<pre id="save"></pre>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
